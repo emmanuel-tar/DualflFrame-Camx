@@ -1,0 +1,6 @@
+{
+  "name": "DualFrame Camera",
+  "description": "Professional dual-orientation camera studio that simultaneously captures and saves full landscape and adjustable portrait photos and videos in one shot.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": []
+}
